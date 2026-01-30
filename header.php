@@ -1,14 +1,18 @@
+<?php session_start(); ?>
+
 <nav>
 
 <ul>
-
+<?php if (isset($_SESSION['usn'])) { ?>
 <li class="logo ">parking</li>
-<li><a href="index.php">proprietaire</a></li>
+<li><a href="propriétaire.php">propriétaire</a></li>
 <li><a href="voiture.php">voiture</a> </li>
 <li><a href="delete_donner.php">supprimer </a> </li>
 <li><a href="update_donner.php">modifier </a></li>
-<li><a href="tiket.php">tiket</a></li>
+<li><a href="tiket.php">ticket</a></li>
+<li><a href="logout.php">déconnexion</a></li>
 </ul>
+<?php }else{echo "<script> window.location.href='index.php';</script>";} ?>
 </nav>
 
 <style>

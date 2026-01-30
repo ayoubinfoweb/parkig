@@ -1,6 +1,9 @@
 <?php
+session_start();
 include('connexion.php');
 
+if (!isset($_SESSION['usn'])) {
+    
 $mle = $_POST['mle'];
 $marque = $_POST['marque'];
 $coleur = $_POST['coleur'];
@@ -9,6 +12,12 @@ $cin = $_POST['cin'];
 $update = mysqli_query($conn, "UPDATE propriétaire JOIN voiture USING(cin)
     SET mle='$mle', marque='$marque', coleur='$coleur', date='$date'
     WHERE cin='$cin'");
+
+   } else {
+       echo "<script> window.location.href='index.php';</script>";
+   }
+
+
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -46,7 +55,7 @@ $update = mysqli_query($conn, "UPDATE propriétaire JOIN voiture USING(cin)
             <?php endif; ?>
 
             <div class="text-center mt-4">
-                <a href="index.php" class="btn btn-primary">⬅ Retour à l'accueil</a>
+                <a href="propriétaire.php" class="btn btn-primary">⬅ Retour à l'accueil</a>
             </div>
 
         </div>

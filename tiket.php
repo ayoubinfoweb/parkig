@@ -1,5 +1,6 @@
 <?php
 include 'connexion.php';
+include 'header.php';
 ?>
 
 
@@ -20,7 +21,7 @@ include 'connexion.php';
         <div class="card shadow p-4">
             <h2 class="text-center text-primary mb-4">Choisir un CIN</h2>
 
-            <form action="imprimer_tiket.php" method="get">
+            <form action="code_imprimer_tiket.php" method="get">
                 <div class="mb-3">
                     <label for="cin" class="form-label">CIN :</label>
                     <select class="form-select" name="cin" id="cin" required>
@@ -35,7 +36,7 @@ include 'connexion.php';
                 </div>
                 <div class="text-center">
                     <button type="submit" class="btn btn-primary">Afficher Fiche</button>
-                    <a href="index.php" class="btn btn-secondary">⬅ Retour</a>
+                    <a href="propriétaire.php" class="btn btn-secondary">⬅ Retour</a>
 
                 </div>
             </form>

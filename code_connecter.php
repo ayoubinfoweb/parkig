@@ -1,4 +1,5 @@
 <?php
+session_start();
 include("connexion.php");
 
 $usn = $_POST['usn'];
@@ -12,11 +13,10 @@ $result = mysqli_stmt_get_result($stmt);
 
 if ($result && mysqli_num_rows($result) > 0) {
     $row = mysqli_fetch_assoc($result);
+    $_SESSION['usn'] = $row['usn'];
     if (password_verify($pass, $row['pass'])) {
-       header("Location: propriétaire.php");
+        echo "<script> window.location.href='propriétaire.php';</script>";
     } else {
         echo "Mot de passe incorrect.";
     }
-} else {
-    echo "Nom d'utilisateur introuvable.";
 }

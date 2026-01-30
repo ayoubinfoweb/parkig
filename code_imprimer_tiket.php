@@ -1,5 +1,7 @@
 <?php
+session_start();
 include('connexion.php');
+if (!isset($_SESSION['usn'])) {
 
 $cin = $_GET["cin"] ?? '';
 
@@ -17,6 +19,10 @@ if ($result->num_rows == 0) {
 }
 
 $data = $result->fetch_assoc();
+
+} else {
+    echo "<script> window.location.href='index.php';</script>";
+}
 
 
 ?>
@@ -52,7 +58,7 @@ $data = $result->fetch_assoc();
 
             <div class="text-center no-print mt-3">
                 <button class="btn btn-success me-2" onclick="window.print()">Imprimer</button>
-                <a href="index.php" class="btn btn-secondary">⬅ Retour</a>
+                <a href="tiket.php" class="btn btn-secondary">⬅ Retour</a>
             </div>
         </div>
     </div>

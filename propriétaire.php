@@ -1,3 +1,4 @@
+
 <?php include 'connexion.php'; ?>
 
 <!DOCTYPE html>
@@ -27,7 +28,7 @@
             <div class="card shadow">
                 <div class="card-body">
 
-                    <form action="voiture_code.php" method="post">
+                    <form action="code_propriétaire.php" method="post">
 
                         <div class="mb-3">
                             <label class="form-label">CIN</label>

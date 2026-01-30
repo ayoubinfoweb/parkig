@@ -1,3 +1,4 @@
+
 <?php
 include 'connexion.php';
 ?>
@@ -14,7 +15,7 @@ include 'connexion.php';
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-
+<?php include 'header.php'; ?>  
 <body class="bg-light">
     <div class="container mt-5">
         <div class="card shadow p-4">
@@ -25,6 +26,7 @@ include 'connexion.php';
                     <label for="cin" class="form-label">CIN :</label>
                     <select class="form-select" name="cin" id="cin" required>
                         <option value="">-- Sélectionner CIN --</option>
+                    
                         <?php
                         $result = $conn->query("SELECT DISTINCT cin ,nom FROM propriétaire");
                         while ($row = $result->fetch_assoc()) {
@@ -35,10 +37,10 @@ include 'connexion.php';
                 </div>
                 <div class="text-center">
                     <button type="submit" class="btn btn-danger">Supprimer</button>
-                    <a href="index.php" class="btn btn-secondary">⬅ Retour</a>
+                    <a href="propriétaire.php" class="btn btn-secondary">⬅ Retour</a>
 
                 </div>
-            </form>
+                            </form>
         </div>
     </div>
 

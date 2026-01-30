@@ -20,7 +20,7 @@
                 </div>
 
                 <div class="card-body">
-                    <form action="connecter.php" method="POST">
+                    <form action="code_connecter.php" method="POST">
 
                         <div class="mb-3">
                             <label class="form-label">Nom d'utilisateur</label>

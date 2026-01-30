@@ -15,7 +15,8 @@
     <?php include('header.php'); ?>
     <section>
         <h1>ajouter un voiture</h1>
-        <form action="voiture_code.php" method="post">
+       
+        <form action=" code_voiture.php" method="post">
             <input type="text" name="mle" placeholder="mle">
             <input type="text" name="marque" placeholder="marque">
             <input type="text" name="coleur" placeholder="couleur">
@@ -32,6 +33,9 @@
              </select>
 
             <input type="submit" name="btn2" value="sauvgarder">
+
+
+
 
         </form>
 
